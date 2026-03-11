@@ -1,0 +1,7 @@
+$schema: 'https://moonrepo.dev/schemas/toolchain.json'
+
+proto:
+  version: '0.53.4'
+
+rust:
+  version: '1.90.0'

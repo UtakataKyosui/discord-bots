@@ -1,0 +1,11 @@
+$schema: './cache/schemas/workspace.json'
+
+projects:
+  - 'apps/*'
+
+vcs:
+  manager: 'git'
+  defaultBranch: 'main'
+
+experiments:
+  gitV2: true
